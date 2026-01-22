@@ -1,0 +1,11 @@
+{
+ "name": "nerds-prototype",
+ "forwardPorts": [3000],
+ "portsAttributes": {
+   "3000": {
+     "label": "app",
+     "onAutoForward": "openBrowser",
+      "visibility": "public"
+    }
+  }
+}
